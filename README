@@ -1,0 +1,27 @@
+# Restaurant Management System
+
+A web-based Restaurant Management System developed using Spring Boot and MySQL.
+
+## Features
+- Menu Management (Add/View items)
+- Order Management
+- Order status updates
+- REST APIs tested using Postman
+- Clean and responsive UI
+
+## Tech Stack
+- Java 17
+- Spring Boot
+- Spring Data JPA
+- MySQL
+- HTML, CSS
+- Maven
+
+## How to Run
+1. Clone the repository
+2. Configure MySQL in application.properties
+3. Run the Spring Boot application
+4. Access UI at http://localhost:8080/
+
+## Author
+Nuha Zahra Fathima
